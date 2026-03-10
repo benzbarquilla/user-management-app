@@ -1,0 +1,15 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+.header {
+  width: 80%;
+  display: flex;
+  gap: 20px;
+}
+
+.mainContainer > table {
+  max-width: 80%;
+}
